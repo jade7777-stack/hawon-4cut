@@ -1,0 +1,7 @@
+[
+  {"file": "frame_A.png", "name": "밤하늘 금빛", "msg": {"x": 512, "y": 952, "size": 30, "bg": "#fffaf0", "color": "#1f2a52", "border": "#d9b56a"}},
+  {"file": "frame_B.png", "name": "크림 졸업생", "msg": {"x": 512, "y": 978, "size": 30, "bg": "#ffffff", "color": "#4a3426", "border": "#c9a77c"}},
+  {"file": "frame_C.png", "name": "세로 네컷 (2장)", "order": "strips", "msg": [
+    {"x": 278, "y": 1192, "size": 22, "maxW": 340, "bg": "#ffffff", "color": "#4a3426", "border": "#c9a77c"},
+    {"x": 786, "y": 1192, "size": 22, "maxW": 340, "bg": "#ffffff", "color": "#4a3426", "border": "#c9a77c"}]}
+]
